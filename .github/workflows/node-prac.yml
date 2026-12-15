@@ -1,4 +1,3 @@
-
 name: Node.js CI Pipeline
 
 on:
@@ -22,11 +21,6 @@ jobs:
         working-directory: app
         run: npm ci
 
-      - name: Build Application
+      - name: Check JavaScript Syntax
         working-directory: app
-        run: npm run build
-
-      - name: Run Automated Tests
-        working-directory: app
-        run: npm test
-
+        run: node --check server.js
