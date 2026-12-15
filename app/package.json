@@ -1,0 +1,17 @@
+{
+  "name": "my-ci-cd-app",
+  "version": "1.0.0",
+  "description": "SRE CI/CD assessment Node.js application",
+  "main": "server.js",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  }
+}
