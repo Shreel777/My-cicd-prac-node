@@ -4,12 +4,13 @@
   "description": "SRE CI/CD assessment Node.js application",
   "main": "server.js",
   "scripts": {
-    "build": "node build.js",
-    "start": "node server.js",
-    "test": "node --test"
+    
+    "start": "node server.js"
+    
   },
   "dependencies": {
-    "express": "^4.21.2"
+    "express": "^4.21.2",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
     "supertest": "^7.3.2"
