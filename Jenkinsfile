@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'shreel1928/my-node-app-prac:1.0.0.26060009'
+        DOCKER_IMAGE = 'shreel1928/my-node-app-prac'
         APP_CONTAINER = 'node-cicd-app'
     }
 
