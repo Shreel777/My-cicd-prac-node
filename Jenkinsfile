@@ -57,7 +57,7 @@ pipeline {
 
                     docker run -d \
                         --name $APP_CONTAINER \
-                        -p 3007:3000 \
+                        -p 3008:3000 \
                         $DOCKER_IMAGE:$BUILD_NUMBER
                 '''
             }
